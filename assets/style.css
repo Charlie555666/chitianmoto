@@ -176,6 +176,11 @@ footer.site{background:#141414;color:#999;padding:50px 0 0;font-size:13.5px}
 .contact-note{background:var(--light);border-radius:8px;padding:34px;text-align:center;max-width:700px;margin:0 auto}
 .contact-note h3{font-size:20px;margin-bottom:12px}
 .contact-note p{color:#666}
+/* GEO FAQ */
+.faq-list{max-width:900px;margin:0 auto}
+.faq-i{background:#fff;border:1px solid var(--bd);border-left:4px solid var(--red);border-radius:6px;padding:20px 24px;margin-bottom:14px}
+.faq-i h3{font-size:17px;color:var(--dark);margin-bottom:8px}
+.faq-i p{color:#555;font-size:14.5px}
 /* 响应式 */
 @media(max-width:1000px){.acc{flex-direction:column;height:auto}.acc li,.acc li.on{flex:none;height:200px}.acc li.on{height:340px}.about-ct,.news-ct{grid-template-columns:1fr}.statbar{grid-template-columns:repeat(2,1fr)}.type-bg{grid-template-columns:1fr}.hero.ct .slide img{height:340px;min-height:0}.p-grid{grid-template-columns:repeat(2,1fr)}.cat-grid{grid-template-columns:repeat(2,1fr)}.ft-grid{grid-template-columns:1fr 1fr}.d-main{grid-template-columns:1fr}.pban{padding:64px 0 56px}.pban h1{font-size:28px}}
 @media(max-width:760px){nav.main{display:none}.mnav{display:block}nav.main.open{display:block;position:absolute;top:100%;left:0;right:0;background:#fff;box-shadow:0 10px 20px rgba(0,0,0,.1)}nav.main.open>ul{flex-direction:column}.parts-grid{grid-template-columns:repeat(2,1fr)}.tabs a{padding:12px 14px;font-size:14px}}
